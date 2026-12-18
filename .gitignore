@@ -10,5 +10,4 @@ __pycache__/
 *.pth
 *.safetensors
 .env
-_build_notebooks.py
 

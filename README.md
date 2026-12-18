@@ -2,6 +2,8 @@
 
 Huit notebooks PyTorch en français, associés aux huit énoncés du cours. Les TP GAN et StyleGAN sont regroupés dans le même dossier.
 
+**Exécution vérifiée le 18 décembre 2026.** Les huit notebooks ont été exécutés sur la RTX 5070 Ti Laptop GPU, soit 43 cellules de code et 105 figures enregistrées. La vérification des notebooks ne signale aucune erreur d'exécution et `pip check` ne signale aucun conflit de dépendances.
+
 | Dossier | Contenu |
 | --- | --- |
 | [TP01_Introduction](TP01_Introduction) | Bernoulli, gaussiennes, EM, ACP et modèles autorégressifs |
@@ -16,7 +18,7 @@ Huit notebooks PyTorch en français, associés aux huit énoncés du cours. Les 
 
 Configuration locale vérifiée avec Python 3.12, PyTorch 2.8.0 et CUDA 12.8 sur une GeForce RTX 5070 Ti Laptop GPU (compute capability 12.0, 12 Go de mémoire vidéo).
 
-Depuis PowerShell dans la racine du projet :
+Les commandes suivantes s'exécutent dans PowerShell à la racine du projet.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -34,20 +36,20 @@ Sélectionner le noyau **Python (IA generative CUDA)** dans Jupyter ou VS Code.
 .\.venv\Scripts\python.exe execute_notebooks.py
 ```
 
-Le script exécute les huit notebooks dans l'ordre, conserve les sorties et indique les erreurs. Le TP DDIM recharge le poids enregistré par le TP DDPM. Pour lancer un TP spécifique :
+Le script exécute les huit notebooks dans l'ordre, conserve les sorties et indique les erreurs. Le TP DDIM recharge le poids enregistré par le TP DDPM. La commande suivante lance un TP spécifique.
 
 ```powershell
 .\.venv\Scripts\python.exe execute_notebooks.py TP04
 ```
 
-Le profil pédagogique par défaut utilise des sous-ensembles et des nombres d'époques adaptés à un ordinateur portable. Le TP 3D utilise deux minutes d'entraînement par modèle à budget égal, 160 formes d'apprentissage et 40 formes de test. Le profil complet augmente les budgets, le volume de données et les époques :
+Le profil pédagogique par défaut utilise des sous-ensembles et des nombres d'époques adaptés à un ordinateur portable. Le TP 3D utilise deux minutes d'entraînement par modèle à budget égal, 160 formes d'apprentissage et 40 formes de test. Le profil complet augmente les budgets, le volume de données et les époques.
 
 ```powershell
 $env:TP_FULL = '1'
 .\.venv\Scripts\python.exe execute_notebooks.py
 ```
 
-Les résultats sont reproductibles avec les graines affichées. Les courbes et images générées sont conservées dans les notebooks. Les jeux de données, modèles téléchargés et poids entraînés sont stockés localement dans `data/` et `checkpoints/` et sont ignorés par Git.
+Les expériences utilisent une graine fixe et peuvent présenter de légères variations numériques ou de durée avec CUDA. Les courbes et images générées sont conservées dans les notebooks. Les jeux de données, modèles téléchargés et poids entraînés sont stockés localement dans `data/` et `checkpoints/` et sont ignorés par Git.
 
 ## Sources de données
 
