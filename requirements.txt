@@ -1,0 +1,22 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+numpy<2.3
+scipy
+matplotlib
+scikit-learn
+pandas
+notebook
+ipykernel
+nbconvert
+nbformat
+tqdm
+transformers>=4.49,<5
+diffusers>=0.32,<1
+accelerate
+safetensors
+huggingface-hub<1
+torch-geometric
+nltk
+ipywidgets
+

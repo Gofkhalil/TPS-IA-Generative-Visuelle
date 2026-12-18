@@ -1,0 +1,14 @@
+.venv/
+data/
+checkpoints/
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+*.log
+*.ipynb.tmp
+*.pt
+*.pth
+*.safetensors
+.env
+_build_notebooks.py
+
